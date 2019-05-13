@@ -160,4 +160,19 @@
   ]
   ```
 
-### 
+### 5. 查询所有电影分类
+
+- **URL:**  http://localhost:8080/movies/genres
+
+- **Method:**  GET
+
+- **Params:**  none
+
+- **Response** 
+
+  - Status: 200
+
+  ```json
+  ["剧情","家庭","奇幻","冒险","动作","喜剧"]
+  ```
+
