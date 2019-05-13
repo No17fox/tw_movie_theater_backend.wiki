@@ -6,7 +6,7 @@ USE tw_movie_theater;
 
 -- id,alt,year,title,rating,original_title,directors,casts,genres,image
 CREATE TABLE movie (
-	id INT PRIMARY KEY,
+    id INT PRIMARY KEY,
     alt VARCHAR(50),
     year INT,
     title VARCHAR(100),
