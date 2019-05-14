@@ -162,7 +162,7 @@
 
 ### 5. 查询所有电影分类
 
-- **URL:**  http://localhost:8080/movies/genres
+- **URL:**  http://localhost:8080/genres
 
 - **Method:**  GET
 
