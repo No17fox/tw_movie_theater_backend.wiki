@@ -19,9 +19,9 @@
       "title": "大鱼",
       "rating": "8.7",
       "original_title": "Big Fish",
-      "directors": ["蒂姆·波顿"],
-      "casts": ["伊万·麦克格雷格","阿尔伯特·芬尼","比利·克鲁德普"],
-      "genres": ["剧情","家庭","奇幻"],
+      "directors": "蒂姆·波顿",
+      "casts": "伊万·麦克格雷格,阿尔伯特·芬尼,比利·克鲁德普",
+      "genres": "剧情,家庭,奇幻",
       "image": "https://img3.doubanio.com/view/movie_poster_cover/spst/public/p692813374.jpg"
     },
     {
@@ -31,9 +31,9 @@
       "title": "霸王别姬",
       "rating": "9.5",
       "original_title": "霸王别姬",
-      "directors": ["陈凯歌"],
-      "casts": ["张国荣","张丰毅","巩俐"],
-      "genres": ["剧情","爱情","同性"],
+      "directors": "陈凯歌",
+      "casts": "张国荣,张丰毅,巩俐",
+      "genres": "剧情,爱情,同性",
       "image": "https://img3.doubanio.com/view/movie_poster_cover/spst/public/p1910813120.jpg"
     }
   ]
@@ -59,16 +59,16 @@
       "title": "大鱼",
       "rating": "8.7",
       "original_title": "Big Fish",
-      "directors": ["蒂姆·波顿"],
-      "casts": ["伊万·麦克格雷格","阿尔伯特·芬尼","比利·克鲁德普"],
-      "genres": ["剧情","家庭","奇幻"],
+      "directors": "蒂姆·波顿",
+      "casts": "伊万·麦克格雷格,阿尔伯特·芬尼,比利·克鲁德普",
+      "genres": "剧情,家庭,奇幻",
       "image": "https://img3.doubanio.com/view/movie_poster_cover/spst/public/p692813374.jpg"
   }
   ```
 
 ### 3. 根据分类查询电影
 
-- **URL:**  http://localhost:8080/movies/
+- **URL:**  http://localhost:8080/movies/genres
 
 - **Method:**  GET
 
@@ -93,9 +93,9 @@
       "title": "大鱼",
       "rating": "8.7",
       "original_title": "Big Fish",
-      "directors": ["蒂姆·波顿"],
-      "casts": ["伊万·麦克格雷格","阿尔伯特·芬尼","比利·克鲁德普"],
-      "genres": ["剧情","家庭","奇幻"],
+      "directors": "蒂姆·波顿",
+      "casts": "伊万·麦克格雷格,阿尔伯特·芬尼,比利·克鲁德普",
+      "genres": "剧情",
       "image": "https://img3.doubanio.com/view/movie_poster_cover/spst/public/p692813374.jpg"
     },
     {
@@ -105,9 +105,9 @@
       "title": "霸王别姬",
       "rating": "9.5",
       "original_title": "霸王别姬",
-      "directors": ["陈凯歌"],
-      "casts": ["张国荣","张丰毅","巩俐"],
-      "genres": ["剧情","爱情","同性"],
+      "directors": "陈凯歌",
+      "casts": "张国荣,张丰毅,巩俐",
+      "genres": "剧情",
       "image": "https://img3.doubanio.com/view/movie_poster_cover/spst/public/p1910813120.jpg"
     }
   ]
@@ -115,7 +115,7 @@
 
 ### 4. 根据关键字查询电影
 
-- **URL:**  http://localhost:8080/movies/
+- **URL:**  http://localhost:8080/movies/search
 
 - **Method:**  GET
 
@@ -123,7 +123,7 @@
 
   ```json
   {
-      "search": "大"
+      "key": "大"
   }
   ```
 
@@ -140,9 +140,9 @@
       "title": "大鱼",
       "rating": "8.7",
       "original_title": "Big Fish",
-      "directors": ["蒂姆·波顿"],
-      "casts": ["伊万·麦克格雷格","阿尔伯特·芬尼","比利·克鲁德普"],
-      "genres": ["剧情","家庭","奇幻"],
+      "directors": "蒂姆·波顿",
+      "casts": "伊万·麦克格雷格,阿尔伯特·芬尼,比利·克鲁德普",
+      "genres": "剧情,家庭,奇幻",
       "image": "https://img3.doubanio.com/view/movie_poster_cover/spst/public/p692813374.jpg"
     },
     {
@@ -152,9 +152,9 @@
       "title": "大话西游之大圣娶亲",
       "rating": "9.2",
       "original_title": "西遊記大結局之仙履奇緣",
-      "directors": ["刘镇伟"],
-      "casts": ["周星驰","吴孟达","朱茵"],
-      "genres": ["动作","冒险","喜剧"],
+      "directors": "刘镇伟",
+      "casts": "周星驰,吴孟达,朱茵",
+      "genres": "动作,冒险,喜剧",
       "image": "https://img3.doubanio.com/view/movie_poster_cover/spst/public/p2455050536.jpg"
     }
   ]
